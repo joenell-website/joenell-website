@@ -43,6 +43,8 @@ var ALB=[
  {names:t.a5n,eb:t.eng,kind:t.a5k,d:t.a5d,cover:'je-cover',pages:[['mat','je-1',t.a5c1],['mat','je-s4',t.nwater],['duo',['je-forehead','je-laugh'],t.neasy],['mat','je-7',t.a5c2]]},
  {names:t.a2n,eb:t.eng,kind:t.a2k,d:t.a2d,cover:'cl-engagement-beach',pages:[['mat','cl-engagement-walk',t.a2c1],['full','cl-engagement-blossom-gaze'],['mat','cl-engagement-blossom-camera',t.nsp],['full','cl-engagement-hands'],['mat','cl-engagement-sunset-embrace',t.a2c2],['mat','cl-engagement-cover',t.a2c3],['full','cl-engagement-embrace'],['mat','cl-engagement-silhouette',t.a2c4]]}
 ];
+var pick=(root.getAttribute('data-albums')||'').split(',').map(Number).filter(function(n){return n>=1&&n<=ALB.length});
+if(pick.length){ALB=pick.map(function(n){return ALB[n-1]}).concat(ALB.filter(function(a,i){return pick.indexOf(i+1)<0}))}
 var url=function(n){return '/images/alb-'+n+'.jpg?v='+V};
 var CLOSE=({en:'Close album',fr:'Fermer l’album',es:'Cerrar el álbum',zh:'关闭相册',pa:'ਐਲਬਮ ਬੰਦ ਕਰੋ'})[lang]||'Close album';
 var OPEN=({en:['Open this album','Previous album','Next album'],fr:['Ouvrir cet album','Album précédent','Album suivant'],es:['Abrir este álbum','Álbum anterior','Álbum siguiente'],zh:['打开这本相册','上一本相册','下一本相册'],pa:['ਇਹ ਐਲਬਮ ਖੋਲ੍ਹੋ','ਪਿਛਲੀ ਐਲਬਮ','ਅਗਲੀ ਐਲਬਮ']})[lang]||['Open this album','Previous album','Next album'];

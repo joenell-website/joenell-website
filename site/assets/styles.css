@@ -649,3 +649,13 @@ body:has(.lang-offer.show) .msg-fab{bottom:96px}
 
 /* Home service cards (Dec 9 2026): card photos are exact 2:3 crops; on phones each photo shows whole at full width */
 @media (max-width:900px){.panel .ph{aspect-ratio:auto}.panel .ph img{height:auto;display:block}}
+
+/* Album-led page tops (Dec 9 2026): service, area, pricing, contact and journal pages open like the portfolio:
+   the album carousel first, then the page title in a centred band */
+.pf-close{padding:72px 0 88px;background:linear-gradient(180deg,var(--page,#FAF8F4),#f3ece0);border-top:1px solid rgba(176,138,79,.22)}
+.pf-close .wh-copy{max-width:720px;margin:0 auto;align-items:center;text-align:center}
+.pf-close .wh-actions{justify-content:center}
+.pf-close .wh-proof{justify-content:center;width:100%}
+.pf-close.pg-intro{padding:60px 0 64px;border-bottom:1px solid rgba(176,138,79,.18)}
+.pf-close.pg-intro .eyebrow{color:#b08a4f}
+@media (max-width:600px){.pf-close.pg-intro{padding:44px 0 48px}}
