@@ -646,3 +646,6 @@ body:has(.lang-offer.show) .msg-fab{bottom:96px}
    photo fills edge to edge, couple centred, faces fully in frame. */
 .panel .ph{aspect-ratio:2/3}
 @media (max-width:900px){.panel .ph{aspect-ratio:3/4}}
+
+/* Home service cards (Dec 9 2026): card photos are exact 2:3 crops; on phones each photo shows whole at full width */
+@media (max-width:900px){.panel .ph{aspect-ratio:auto}.panel .ph img{height:auto;display:block}}
