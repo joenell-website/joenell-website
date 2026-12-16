@@ -1,7 +1,43 @@
-User-agent: GPTBot
-Disallow: /
+# Joenell Photography — robots.txt
+# AI SEARCH / ANSWER bots are welcome: they let ChatGPT, Perplexity, Claude,
+# Copilot and Gemini find and recommend this site (with a link back).
+# AI TRAINING bots stay blocked: the photographs are not training data.
+
+# --- AI search & answer engines (allowed) ---
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /app/
 
 User-agent: ChatGPT-User
+Allow: /
+Disallow: /app/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /app/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /app/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /app/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /app/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /app/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /app/
+
+# --- AI model training (blocked) ---
+User-agent: GPTBot
 Disallow: /
 
 User-agent: CCBot
@@ -17,9 +53,6 @@ User-agent: ClaudeBot
 Disallow: /
 
 User-agent: Claude-Web
-Disallow: /
-
-User-agent: PerplexityBot
 Disallow: /
 
 User-agent: Bytespider
@@ -49,6 +82,7 @@ Disallow: /
 User-agent: cohere-ai
 Disallow: /
 
+# --- Everyone else (Googlebot, Bingbot, Applebot, Pinterest…) ---
 User-agent: Pinterestbot
 Allow: /
 
